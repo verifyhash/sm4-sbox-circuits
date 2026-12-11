@@ -1,0 +1,22 @@
+{
+  "title": "SM4 S-Box Boolean Circuits: 106 Gates (32 ANDs) and AND-Depth-4 Pareto Frontier",
+  "upload_type": "software",
+  "description": "<p>Six exhaustively verified (256/256) straight-line Boolean circuits strictly over {AND, XOR, XNOR} (0 NOT gates, 0 dead gates) implementing the standard RFC 8998 / GB/T 32907 SM4 S-box:</p><ul><li><strong>106 gates (32 AND, 61 XOR, 13 XNOR, depth 30, AD=7)</strong> &mdash; minimum total gate count and 32 AND gates via a basis-changing 5-AND GF(2^4) inversion tower.</li><li><strong>107 gates (32 AND, 63 XOR, 12 XNOR, depth 26, AD=7)</strong> &mdash; 32-AND circuit 4 levels shallower.</li><li><strong>AND-depth 4 Pareto frontier (33 ANDs):</strong> 108g@d21, 109g@d19, 111g@d18, and 112g@d17.</li></ul><p>Includes JSON and SLP files, a zero-dependency Python 3 verifier from the algebraic GF(2)[x]/(x^8+x^7+x^6+x^5+x^4+x^2+1) definition with must-fail mutation controls, and SHA-256 checksums.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SM4",
+    "SM4 S-box",
+    "Boolean circuit",
+    "straight-line program",
+    "multiplicative complexity",
+    "AND-depth",
+    "RFC 8998",
+    "circuit complexity"
+  ],
+  "version": "1.0.0"
+}

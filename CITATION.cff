@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "SM4 S-Box Boolean Circuits (106 Gates, 32 ANDs & AND-Depth-4 Pareto Frontier)"
+message: "If you use these verified SM4 S-box circuits, please cite this release."
+type: software
+authors:
+  - name: "VerifyHash"
+repository-code: "https://github.com/verifyhash/sm4-sbox-circuits"
+url: "https://verifyhash.com"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
+keywords:
+  - SM4
+  - S-box
+  - Boolean circuit
+  - straight-line program
+  - multiplicative complexity
+  - AND-depth
+  - RFC 8998
